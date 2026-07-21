@@ -1,0 +1,33 @@
+{
+    "name": "spurs-cloud/accounts-laravel",
+    "description": "Spurs Accounts SDK for Laravel — shared-session SSO for first-party Spurs apps, and OAuth2/OIDC for third-party apps.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["spurs", "sso", "oidc", "laravel", "authentication"],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/auth": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "SpursCloud\\Accounts\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SpursCloud\\Accounts\\SpursServiceProvider"
+            ],
+            "aliases": {
+                "Spurs": "SpursCloud\\Accounts\\Facades\\Spurs"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
